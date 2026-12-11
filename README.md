@@ -8,7 +8,7 @@
   
   ```yaml
   name: Naveed A.
-  located_in: Hessen, Germany
+  located_in: Germany
   current_status: Skid | Student
   education:
     [
